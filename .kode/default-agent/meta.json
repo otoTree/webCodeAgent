@@ -1,0 +1,117 @@
+{
+  "agentId": "default-agent",
+  "templateId": "coding-agent",
+  "createdAt": "2025-12-19T07:30:09.929Z",
+  "lineage": [],
+  "configVersion": "v2.7.0",
+  "messageCount": 10,
+  "lastSfpIndex": 9,
+  "metadata": {
+    "agentId": "default-agent",
+    "templateId": "coding-agent",
+    "sandboxConfig": {
+      "kind": "local",
+      "workDir": "/Users/hjr/Desktop/webCodeAgent",
+      "enforceBoundary": false
+    },
+    "modelConfig": {
+      "provider": "anthropic",
+      "model": "claude-3-5-sonnet-20241022",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "apiKey": "sk-3b9f5d8a953945d78deed0790eba4591",
+      "maxTokens": 4096,
+      "temperature": 0.7
+    },
+    "tools": [
+      {
+        "source": "registered",
+        "name": "fs_read",
+        "registryId": "fs_read",
+        "metadata": {
+          "version": "1.0",
+          "access": "read",
+          "mutates": false
+        }
+      },
+      {
+        "source": "registered",
+        "name": "fs_write",
+        "registryId": "fs_write",
+        "metadata": {
+          "version": "1.0",
+          "access": "write",
+          "mutates": true
+        }
+      },
+      {
+        "source": "registered",
+        "name": "fs_edit",
+        "registryId": "fs_edit",
+        "metadata": {
+          "version": "1.0",
+          "access": "write",
+          "mutates": true
+        }
+      },
+      {
+        "source": "registered",
+        "name": "fs_glob",
+        "registryId": "fs_glob",
+        "metadata": {
+          "version": "1.0",
+          "access": "read",
+          "mutates": false
+        }
+      },
+      {
+        "source": "registered",
+        "name": "fs_grep",
+        "registryId": "fs_grep",
+        "metadata": {
+          "version": "1.0",
+          "access": "read",
+          "mutates": false
+        }
+      },
+      {
+        "source": "registered",
+        "name": "bash_run",
+        "registryId": "bash_run",
+        "metadata": {
+          "version": "1.0",
+          "access": "write",
+          "mutates": true
+        }
+      },
+      {
+        "source": "registered",
+        "name": "todo_read",
+        "registryId": "todo_read",
+        "metadata": {
+          "version": "1.0",
+          "access": "read",
+          "mutates": false
+        }
+      },
+      {
+        "source": "registered",
+        "name": "todo_write",
+        "registryId": "todo_write",
+        "metadata": {
+          "version": "1.0",
+          "access": "write",
+          "mutates": true
+        }
+      }
+    ],
+    "exposeThinking": false,
+    "permission": {
+      "mode": "auto"
+    },
+    "createdAt": "2025-12-19T07:30:09.929Z",
+    "updatedAt": "2025-12-19T07:58:59.357Z",
+    "configVersion": "v2.7.0",
+    "lineage": [],
+    "breakpoint": "PRE_MODEL"
+  }
+}
